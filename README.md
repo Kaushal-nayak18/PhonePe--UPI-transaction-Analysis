@@ -83,6 +83,6 @@ These filters help users explore transaction data from different perspectives.
 
 ## Author
 
-**Kaushal Singh**
+**Kaushal Singh Nayak**
 
 Aspiring Data Analyst | B.Tech (AIDS)
